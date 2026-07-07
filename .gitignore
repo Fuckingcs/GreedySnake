@@ -1,0 +1,10 @@
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# System
+Thumbs.db
+desktop.ini
